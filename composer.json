@@ -1,7 +1,7 @@
 {
     "name": "xrow/xrownoderelation-ls",
     "description": "Event extension for eZ Publish",
-    "type": "ezpublish-legacy-extension",
+    "type": "exponential-extension",
     "license": "GPL-2.0",
     "authors": [
         {
@@ -14,6 +14,7 @@
         "ezsystems/ezpublish-legacy-installer": "*"
     },
     "extra": {
+        "exponential": { "status": "approved" },
         "ezpublish-legacy-extension-name": "xrownoderelation"
     }
 }
