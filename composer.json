@@ -1,6 +1,6 @@
 {
-    "name": "xrow/xrownoderelation-ls",
-    "description": "Event extension for eZ Publish",
+    "name": "se7enxweb/xrownoderelation",
+    "description": "A datatype for storing a node relation in Exponential.",
     "type": "exponential-extension",
     "license": "GPL-2.0",
     "authors": [
